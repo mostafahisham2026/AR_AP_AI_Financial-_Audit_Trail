@@ -122,9 +122,9 @@ It includes:
 
 ![1.Financial Management Dashboard](1.Financial_Management_Dashboard.jpg)
 
-2. Executive Financial Dashboard
+2. Executive Financial Dashboard Preparation
 
-The Executive Financial Dashboard provides a high-level management view using validated financial KPIs.
+The Executive Financial Dashboard Preparation provides a high-level management view using validated financial KPIs.
 
 Key indicators include:
 
