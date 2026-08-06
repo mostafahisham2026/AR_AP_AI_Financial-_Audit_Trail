@@ -1,0 +1,14 @@
+KPI,Value,Formula,Definition
+Customer Collection Rate,44.086022,Cash Collected ÷ Credit Sales × 100,Measures the percentage of credit sales collected during the reporting period.
+Supplier Payment Rate,50.0,Supplier Payments ÷ Credit Purchases × 100,Measures the percentage of credit purchases paid during the reporting period.
+Outstanding Receivables,52000.0,Sum of unpaid customer balances,Measures the amount currently owed by customers.
+Outstanding Payables,52000.0,Sum of unpaid supplier balances,Measures the amount currently owed to suppliers.
+Gross Profit,37200.0,Sales − COGS,Measures gross profit before operating and other expenses.
+Gross Profit Margin,40.0,Gross Profit ÷ Sales × 100,Measures the percentage of sales remaining after COGS.
+February Sales Growth,16.129032,(February Sales − January Sales) ÷ January Sales × 100,Measures month-over-month sales growth from January to February.
+March Sales Growth,15.740741,(March Sales − February Sales) ÷ February Sales × 100,Measures month-over-month sales growth from February to March.
+Highest Customer Exposure,30000.0,Maximum outstanding balance for one customer,Identifies the largest individual customer receivable exposure.
+Highest Supplier Exposure,47000.0,Maximum outstanding balance for one supplier,Identifies the largest individual supplier payable exposure.
+Receivables-to-Payables Ratio,1.0,Outstanding Receivables ÷ Outstanding Payables,Compares outstanding customer receivables with outstanding supplier payables.
+Customer D Concentration,57.692308,Customer D Outstanding ÷ Total Outstanding Receivables × 100,Measures the proportion of total outstanding receivables concentrated in Customer D.
+Supplier A Concentration,90.384615,Supplier A Outstanding ÷ Total Outstanding Payables × 100,Measures the proportion of total outstanding payables concentrated in Supplier A.
