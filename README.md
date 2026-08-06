@@ -136,7 +136,7 @@ Key indicators include:
 - Customer D Concentration
 - Supplier A Concentration
 
-![2.Executive Financial Dashboard](2.Executive_Financial_Dashboard.jpg)
+![2.Executive Financial Dashboard Preparation](2.Executive_Financial_Dashboard_Preparation.jpg)
 
 
 💰 Selected Validated Results
