@@ -415,6 +415,6 @@ The project portfolio includes:
 
 Completed ✅
 
-13 Validated KPIs | 6 Management Alerts | 6 Decision Support Areas | 8 Audit Trail Files
+13 Validated KPIs | 6 Management Alerts | 6 Decision Support Areas | 9 Audit Trail Files
 
 This project demonstrates an end-to-end approach to transforming accounting and financial data into validated management insights and executive decision-support reporting.
